@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrícula | CETPRO N° 017</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="logo-container">
+            <img src="img/logo.jpg" alt="Logo CETPRO" class="logo-img">
+            <h1 class="titulo-institucional">CETPRO N° 017<br><span>Maximiliano Morán Arcaya</span></h1>
+        </div>
+        <a href="matricula.html" class="btn-matricula">MATRÍCULA ABIERTA</a>
+    </header>
+
+    <nav class="navbar">
+        <div class="menu-toggle" id="mobile-menu"><i class="fas fa-bars"></i> Menú</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="index.html#nosotros">Nosotros</a></li>
+            <li class="dropdown">
+                <a href="oferta.html">Oferta Educativa <i class="fas fa-caret-down"></i></a>
+                <ul class="dropdown-menu">
+                    <li><a href="artesania.html">Artesanía y Manualidades <span>(Opción Ocupacional)</span></a></li>
+                    <li><a href="peluqueria.html">Peluquería y Barbería <span>(Auxiliar Técnico)</span></a></li>
+                    <li><a href="panaderia.html">Panadería y Pastelería <span>(Auxiliar Técnico)</span></a></li>
+                    <li><a href="corte.html">Corte y Ensamblaje <span>(Auxiliar Técnico)</span></a></li>
+                    <li><a href="contabilidad.html">Asistencia en Contabilidad <span>(Auxiliar Técnico)</span></a></li>
+                    <li><a href="plataformas.html">Plataformas y Servicios TI <span>(Carrera)</span></a></li>
+                </ul>
+            </li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="page-interna">
+            <h3 class="section-title">Formulario de Pre-Inscripción</h3>
+            <div class="form-container">
+                <p class="form-desc">Completa el siguiente formulario para iniciar tu proceso de matrícula.</p>
+                <form id="form-matricula">
+                    <div class="form-group">
+                        <label for="nombres">Nombres y Apellidos completos:</label>
+                        <input type="text" id="nombres" name="nombres" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="dni">Número de DNI:</label>
+                        <input type="text" id="dni" name="dni" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Teléfono / WhatsApp:</label>
+                        <input type="tel" id="telefono" name="telefono" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="carrera">Especialidad a estudiar:</label>
+                        <select id="carrera" name="carrera" required>
+                            <option value="">-- Selecciona una opción --</option>
+                            <option value="artesania">Artesanía y Manualidades</option>
+                            <option value="peluqueria">Peluquería y Barbería</option>
+                            <option value="panaderia">Panadería y Pastelería</option>
+                            <option value="corte">Corte y Ensamblaje</option>
+                            <option value="contabilidad">Asistencia en Contabilidad</option>
+                            <option value="plataformas">Plataformas y Servicios TI</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-submit">ENVIAR SOLICITUD</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacto" class="main-footer">
+        <div class="footer-col">
+            <h4>Contacto</h4>
+            <p><i class="fas fa-map-marker-alt"></i> San Juan de la Virgen, Tumbes</p>
+            <p><i class="fas fa-phone"></i> +51 (Tu número aquí)</p>
+            <p><i class="fas fa-envelope"></i> informes@maximiliano.edu.pe</p>
+        </div>
+        <div class="footer-col redes-sociales">
+            <h4>Síguenos</h4>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
